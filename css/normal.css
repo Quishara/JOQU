@@ -3,10 +3,19 @@
 **************************/
 
 @font-face {
-  font-family: "Comic Relief";
-  src: url(../fonts/ComicRelief-Regular.woff2);
+  font-family: "Anton";
+  src: url("../fonts/Anton-Regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Redaction35";
+  src: url("../fonts/Redaction35-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
 /**************************
@@ -54,6 +63,54 @@ footer {
 **************************/
 
 main {
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15em, 1fr));
+}
+
+h1 {
+  color: deeppink;
+  font-family: "Anton", sans-serif;
+  font-size: 150px;
+  line-height: 0.1;
+  text-align: center;
+}
+
+a {
+  font-family: "Redaction35", sans-serif;
+  color: rgb(0, 255, 68);
+}
+
+/**************************
+* MARK: Navigation
+**************************/
+
+nav ul {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+nav ul li::before {
+  content: "";
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  background-image: url("../images/Silver-star.gif");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
 }
 
 /**************************

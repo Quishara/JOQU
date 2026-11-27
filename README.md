@@ -76,3 +76,25 @@ Ik begin met een stukje eigen content over wie ik ben en hoe ik op deze onderwer
 Als het begin is gemaakt kan ik mijn Garden verder uitbreiden door van alles en nog wat toe te voegen aan mijn website, niet met specifieke volgorde. Spelen met css en html en buttons die bijvoorbeeld de hele website veranderen.​
 ![Screenshot](images/remark/25-50.png)
 ![Screenshot](images/remark/50-50.png)
+
+<h1>23 nov, 2026</h1>
+
+HTML validatie
+Is de HTML die je hebt geschreven nog wel valide? Check het regelmatig, hiermee voorkom je onverklaarbare fouten. En klopt de HTML wel? Gebruik je de juiste elementen op de juiste plek?
+-- ja ik zorg ervoor dat alles op de juiste plek staat.
+
+Toegankelijkheids-check
+Check regelmatig of je website nog wel goed te gebruiken is met het toetsenbord. En of hij nog te begrijpen is met een screenreader. Zitten er alt-teksten op de afbeeldingen? Is het contrast overal hoog genoeg?
+-- dit moet ik nog doen
+
+Is mijn website nog wel adaptief?
+Werkt mijn website nog met light en darkmode? Wat gebeurt er met de prefers-reduced-motion instelling? Werkt het op verschillende schermgroottes?
+-- dit moet ik nog doen
+
+Voldoet mijn website nog wel aan de wet?
+Overtreed je de wet niet? Bijvoorbeeld door afbeeldingen van iemand anders te gebruiken, door je niet aan de AVG te houden, of door iets ontoegankelijk te maken?
+-- dit moet ik checken
+
+Zie ik mezelf nog wel terug in wat ik doe?
+Kijk regelmatig kritisch naar wat je aan het doen bent en vraag je dan af of dit wel is wat je wil maken, en wat je wil leren.
+--ja ik zie mezelf wel nog terug
