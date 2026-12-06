@@ -22,14 +22,12 @@
 * MARK: Custom properties
 **************************/
 
+h1 {
+  color: #d63384;
+}
 
-  h1 {
-    color: #d63384;
-  }
-
-  a {
-    color: #8a2670;
-  }
+a {
+  color: #8a2670;
 }
 
 /**************************
@@ -175,7 +173,6 @@ nav ul li::before {
 **************************/
 
 @media (prefers-color-scheme: light) {
-
   body {
     background-color: white;
     color: #382536;
