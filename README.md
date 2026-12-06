@@ -98,3 +98,5 @@ Overtreed je de wet niet? Bijvoorbeeld door afbeeldingen van iemand anders te ge
 Zie ik mezelf nog wel terug in wat ik doe?
 Kijk regelmatig kritisch naar wat je aan het doen bent en vraag je dan af of dit wel is wat je wil maken, en wat je wil leren.
 --ja ik zie mezelf wel nog terug
+
+<h1>23 nov, 2026</h1>

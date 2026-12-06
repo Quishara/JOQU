@@ -22,8 +22,14 @@
 * MARK: Custom properties
 **************************/
 
-html {
-  color-scheme: light dark;
+
+  h1 {
+    color: #d63384;
+  }
+
+  a {
+    color: #8a2670;
+  }
 }
 
 /**************************
@@ -41,7 +47,19 @@ img {
 }
 
 body {
-  font-family: "Comic Relief", system-ui;
+  font-family: "Redaction35";
+  min-height: 100vh;
+  margin: 0;
+  background-color: black;
+
+  background-image: radial-gradient(
+    ellipse at bottom right,
+    rgba(255, 20, 147, 0.5),
+    transparent 60%
+  );
+
+  background-attachment: fixed;
+  background-repeat: no-repeat;
 }
 
 /**************************
@@ -63,9 +81,13 @@ footer {
 **************************/
 
 main {
-  margin: auto;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(15em, 1fr));
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+article {
+  width: 100%;
 }
 
 h1 {
@@ -79,6 +101,37 @@ h1 {
 a {
   font-family: "Redaction35", sans-serif;
   color: rgb(0, 255, 68);
+}
+
+main {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+h2,
+p {
+  padding-left: 50px;
+}
+
+.foto-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+
+  width: 95%;
+  max-width: 1800px;
+
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.foto-grid img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  display: block;
 }
 
 /**************************
@@ -116,3 +169,32 @@ nav ul li::before {
 /**************************
 * MARK: Section ...
 **************************/
+
+/**************************
+* MARK: Lightmode
+**************************/
+
+@media (prefers-color-scheme: light) {
+
+  body {
+    background-color: white;
+    color: #382536;
+
+    background-image: radial-gradient(
+      ellipse at bottom right,
+      rgba(255, 182, 193, 0.6),
+      transparent 60%
+    );
+
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+  }
+
+  h1 {
+    color: #d63384;
+  }
+
+  a {
+    color: #8a2670;
+  }
+}
