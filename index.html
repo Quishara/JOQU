@@ -36,17 +36,23 @@
         <p>hier wat foto's</p>
 
         <div class="foto-grid">
-          <img src="images/eendje.png" alt="Foto van een eendje in de sloot" />
+          <img
+            src="images/eendje.png"
+            alt="Foto van een eendje in de sloot met mooi licht"
+          />
           <img
             src="images/dayz.png"
-            alt="een screenshot van dayz met een windows frame"
+            alt="een screenshot van dayz character met geweer in een windows frame"
           />
           <img src="images/schelp.png" alt="schelp" />
           <img src="images/solosis.png" alt="de pokemon solosis" />
-          <img src="images/game-beertje.png" alt="beertje met controller" />
+          <img
+            src="images/game-beertje.png"
+            alt="beertje met xbox controller"
+          />
           <img src="images/flower.png" alt="waterverf bloem" />
-          <img src="images/psp.png" alt="psp" />
-          <img src="images/nails.png" alt="nagels" />
+          <img src="images/psp.png" alt="psp met spelletjes" />
+          <img src="images/nails.png" alt="nagels die gedaan zijn" />
         </div>
       </article>
 
@@ -57,6 +63,45 @@
       </article>
     </main>
 
-    <footer></footer>
+    <footer>
+      <form action="https://api.web3forms.com/submit" method="POST">
+        <input
+          type="hidden"
+          name="access_key"
+          value="fc857075-bf38-4504-adf1-cfb89151b804"
+        />
+
+        <fieldset>
+          <legend>Jouw berichtje</legend>
+
+          <label>
+            Naam
+            <input type="text" name="naam" required />
+          </label>
+
+          <label>
+            E-mailadres
+            <input type="email" name="email" required />
+          </label>
+
+          <label>
+            Berichtje
+            <textarea name="bericht" required></textarea>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Even checken</legend>
+
+          <label>
+            <input type="checkbox" name="toestemming" required />
+            Ik ga akkoord met het gebruik van mijn gegevens om mijn bericht te
+            beantwoorden.
+          </label>
+        </fieldset>
+
+        <button type="submit">Versturen</button>
+      </form>
+    </footer>
   </body>
 </html>

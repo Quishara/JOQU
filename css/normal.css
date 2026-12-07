@@ -22,12 +22,17 @@
 * MARK: Custom properties
 **************************/
 
-h1 {
-  color: #d63384;
+html {
+  --bg-invalid: lightpink;
+  --bg-valid: lightgreen;
+  --highlight-valid: green;
+  --highlight-invalid: deeppink;
 }
 
-a {
-  color: #8a2670;
+@property --s {
+  syntax: "<percentage>";
+  inherits: true;
+  initial-value: 0%;
 }
 
 /**************************
@@ -49,6 +54,7 @@ body {
   min-height: 100vh;
   margin: 0;
   background-color: black;
+  color: white;
 
   background-image: radial-gradient(
     ellipse at bottom right,
@@ -74,6 +80,111 @@ header {
 footer {
 }
 
+form {
+  display: grid;
+  gap: 20px;
+  width: 90%;
+  max-width: 500px;
+  margin: 50px auto;
+}
+
+fieldset {
+  display: grid;
+  gap: 15px;
+  border: 1px solid var(--highlight-invalid);
+  padding: 20px;
+  min-width: 0;
+}
+
+legend {
+  color: var(--highlight-invalid);
+}
+
+label {
+  display: block;
+}
+
+input:not([type="checkbox"], [type="hidden"]),
+textarea {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  font: inherit;
+}
+
+button {
+  background-color: var(--highlight-invalid);
+  color: black;
+  padding: 15px;
+  border: none;
+  font: inherit;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: background-color 0.3s;
+}
+
+/**************************
+* MARK: Formulier states
+**************************/
+
+/* Hover state */
+
+input:not([type="checkbox"], [type="hidden"]):hover,
+textarea:hover {
+  border-color: var(--highlight-invalid);
+}
+
+button:hover {
+  background-color: var(--bg-invalid);
+}
+
+/* Focus state */
+
+input:focus,
+textarea:focus,
+button:focus {
+  outline: 0.2em solid var(--highlight-invalid);
+  outline-offset: 0.2em;
+}
+
+/* Invalid state */
+
+input:not([type="checkbox"], [type="hidden"]):invalid,
+textarea:invalid {
+  border: 1px solid var(--highlight-invalid);
+}
+
+/* Valid state */
+
+input:not([type="checkbox"], [type="hidden"]):valid,
+textarea:valid {
+  border: 1px solid var(--highlight-valid);
+}
+
+/* Valid en focus tegelijkertijd */
+
+input:valid:focus,
+textarea:valid:focus {
+  outline: 0.2em solid var(--highlight-valid);
+}
+
+/* Valid fieldset */
+
+fieldset:valid {
+  border-color: var(--highlight-valid);
+}
+
+/* Valid formulier */
+
+form:valid button {
+  background-color: var(--bg-valid);
+}
+
+form:valid button:hover {
+  background-color: var(--highlight-valid);
+  color: white;
+}
+
 /**************************
 * MARK: Main
 **************************/
@@ -89,11 +200,33 @@ article {
 }
 
 h1 {
-  color: deeppink;
   font-family: "Anton", sans-serif;
   font-size: 150px;
-  line-height: 0.1;
+  line-height: 1;
   text-align: center;
+
+  background-image: radial-gradient(
+    in oklch at var(--s) var(--s),
+    deeppink,
+    lightpink
+  );
+
+  background-clip: text;
+  color: transparent;
+
+  animation: --s-ani 2s ease-in-out infinite alternate;
+}
+
+/* Animatie van het centerpunt */
+
+@keyframes --s-ani {
+  0% {
+    --s: 0%;
+  }
+
+  100% {
+    --s: 100%;
+  }
 }
 
 a {
@@ -114,7 +247,7 @@ p {
 
 .foto-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(16em, 100%), 1fr));
   gap: 25px;
 
   width: 95%;
@@ -188,7 +321,11 @@ nav ul li::before {
   }
 
   h1 {
-    color: #d63384;
+    background-image: radial-gradient(
+      in oklch at var(--s) var(--s),
+      #d63384,
+      purple
+    );
   }
 
   a {
