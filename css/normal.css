@@ -18,6 +18,14 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Redaction35";
+  src: url("../fonts/Redaction35-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 /**************************
 * MARK: Custom properties
 **************************/
@@ -29,7 +37,15 @@ html {
   --highlight-invalid: deeppink;
 }
 
-@property --s {
+/* hier onder de properties voor de gradient in de titel */
+
+@property --x {
+  syntax: "<percentage>";
+  inherits: true;
+  initial-value: 0%;
+}
+
+@property --y {
   syntax: "<percentage>";
   inherits: true;
   initial-value: 0%;
@@ -47,6 +63,7 @@ html {
 
 img {
   max-width: 100%;
+  height: auto;
 }
 
 body {
@@ -67,10 +84,57 @@ body {
 }
 
 /**************************
-* MARK: Header
+* MARK: Header 
 **************************/
 
 header {
+}
+/* hier onder het collage */
+
+.titel-collage {
+  font-size: 300px;
+
+  background-image: url("../images/joqu-collage.webp");
+  background-size: auto 2.0667em;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  padding: 0.5333em 0;
+}
+
+.titel-collage h1 {
+  margin: 0;
+}
+
+/* hier onder de menu knoppen en effect */
+
+.top-knoppen {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+
+.top-knoppen a {
+  color: deeppink;
+  border: 1px solid deeppink;
+  border-radius: 10px;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-family: "Redaction35", sans-serif;
+  font-weight: 700;
+  transition: background-color 0.3s;
+}
+
+.top-knoppen a:hover {
+  background-color: deeppink;
+  color: black;
+}
+
+.top-knoppen a:focus-visible {
+  outline: 2px solid rgb(0, 255, 68);
+  outline-offset: 4px;
 }
 
 /**************************
@@ -83,9 +147,10 @@ footer {
   align-items: center;
 }
 
-footer h2 {
-  padding: 0;
-  text-align: center;
+/* hier onder hoe ik de webring, onderaan heb gekregen */
+footer .webring {
+  order: 1;
+  padding-bottom: 20px;
 }
 
 form {
@@ -209,31 +274,54 @@ article {
 
 h1 {
   font-family: "Anton", sans-serif;
-  font-size: 150px;
+  font-size: 1em;
   line-height: 1;
   text-align: center;
-
   background-image: radial-gradient(
-    in oklch at var(--s) var(--s),
-    deeppink,
-    lightpink
+    ellipse 130% 150% at var(--x) var(--y) in oklch,
+    red 0%,
+    deeppink 30%,
+    rgb(153, 93, 255) 65%,
+    rgb(0, 100, 255) 100%
   );
 
   background-clip: text;
   color: transparent;
 
-  animation: --s-ani 2s ease-in-out infinite alternate;
+  animation: --s-ani 15s ease-in-out infinite;
 }
 
 /* Animatie van het centerpunt */
 
 @keyframes --s-ani {
   0% {
-    --s: 0%;
+    --x: 0%;
+    --y: 0%;
+  }
+
+  20% {
+    --x: 80%;
+    --y: 30%;
+  }
+
+  40% {
+    --x: 40%;
+    --y: 100%;
+  }
+
+  60% {
+    --x: 100%;
+    --y: 60%;
+  }
+
+  80% {
+    --x: 20%;
+    --y: 80%;
   }
 
   100% {
-    --s: 100%;
+    --x: 0%;
+    --y: 0%;
   }
 }
 
@@ -250,27 +338,28 @@ main {
 
 h2,
 p {
-  padding-left: 50px;
+  text-align: center;
 }
 
 .foto-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(16em, 100%), 1fr));
-  gap: 25px;
-
-  width: 95%;
-  max-width: 1800px;
-
+  grid-template-columns: repeat(auto-fit, minmax(min(12em, 100%), 1fr));
+  gap: 20px;
+  width: 90%;
+  max-width: 1000px;
   margin: 0 auto;
   padding: 20px;
 }
 
 .foto-grid img {
   width: 100%;
-  height: 100%;
+  height: auto;
   aspect-ratio: 4 / 3;
   object-fit: contain;
   display: block;
+  border: 3px solid deeppink;
+  border-radius: 30px;
+  padding: 10px;
 }
 
 /**************************
@@ -284,7 +373,7 @@ nav ul {
   align-items: center;
   gap: 40px;
   list-style: none;
-  padding: 0;
+  padding-bottom: 30px;
   margin: 0;
 }
 
@@ -299,7 +388,7 @@ nav ul li::before {
   display: inline-block;
   width: 20px;
   height: 20px;
-  background-image: url("../images/Silver-star.gif");
+  /* background-image: url("../images/Silver-star.gif"); */
   background-size: contain;
   background-repeat: no-repeat;
   background-position: center;
@@ -330,9 +419,11 @@ nav ul li::before {
 
   h1 {
     background-image: radial-gradient(
-      in oklch at var(--s) var(--s),
-      #d63384,
-      purple
+      ellipse 130% 150% at var(--x) var(--y) in oklch,
+      #d95d70 0%,
+      #d65a9e 30%,
+      #9966cc 65%,
+      #5686d9 100%
     );
   }
 

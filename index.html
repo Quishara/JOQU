@@ -10,27 +10,30 @@
     <link rel="stylesheet" href="./css/normal.css" />
 
     <!-- Voeg jouw eigen domein toe in data-page -->
-    <script
-      data-page="https://example.com"
-      src="./scripts/main.js"
-      defer
-    ></script>
+    <script data-page="https://joqu.nl" src="./scripts/main.js" defer></script>
   </head>
   <body>
     <header>
+      <div class="top-knoppen">
+        <a href="#over-mij">Over mij</a>
+        <a href="#contact">Contact</a>
+      </div>
+
       <nav>
         <ul>
-          <li><a href="index.html">Loadout 1</a></li>
-          <li><a href="https://github.com/account/repo">Loadout 2</a></li>
-          <li><a href="https://github.com/account/repo">Loadout 3</a></li>
+          <li><a href="index.html">☆ Loadout 1</a></li>
+          <li><a href="https://github.com/account/repo">☆ Loadout 2</a></li>
+          <li><a href="https://github.com/account/repo">☆ Loadout 3</a></li>
         </ul>
       </nav>
 
-      <h1>JOQU</h1>
+      <div class="titel-collage">
+        <h1>JOQU</h1>
+      </div>
     </header>
 
     <main>
-      <article>
+      <article id="over-mij">
         <h2>Ontdek</h2>
 
         <p>hier wat foto's</p>
@@ -42,13 +45,13 @@
           />
           <img
             src="images/dayz.png"
-            alt="een screenshot van dayz character met geweer in een windows frame"
+            alt="een screenshot van een dayz character met een geweer in een windows frame"
           />
-          <img src="images/schelp.png" alt="schelp" />
-          <img src="images/solosis.png" alt="de pokemon solosis" />
+          <img src="images/schelp.png" alt="een schelp" />
+          <img src="images/solosis.png" alt="de pokemon, solosis" />
           <img
             src="images/game-beertje.png"
-            alt="beertje met xbox controller"
+            alt="knuffelbeertje met xbox controller"
           />
           <img src="images/flower.png" alt="waterverf bloem" />
           <img src="images/psp.png" alt="psp met spelletjes" />
@@ -63,7 +66,7 @@
       </article>
     </main>
 
-    <footer>
+    <footer id="contact">
       <form action="https://api.web3forms.com/submit" method="POST">
         <input
           type="hidden"
@@ -72,7 +75,7 @@
         />
 
         <fieldset>
-          <legend>Jouw berichtje</legend>
+          <legend>Neem contact op</legend>
 
           <label>
             Naam
