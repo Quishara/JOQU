@@ -87,6 +87,21 @@ body {
 * MARK: Header 
 **************************/
 
+/* Skip to content */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 20px;
+  padding: 10px 20px;
+  background-color: deeppink;
+  color: black;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  top: 20px;
+}
+
 header {
 }
 /* hier onder het collage */
