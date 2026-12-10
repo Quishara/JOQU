@@ -25,6 +25,13 @@
   font-style: normal;
   font-display: swap;
 }
+@font-face {
+  font-family: "Tiny5duo";
+  src: url("../fonts/Tiny5Duo-Regular_.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
 
 /**************************
 * MARK: Custom properties
@@ -37,7 +44,7 @@ html {
   --highlight-invalid: deeppink;
 }
 
-/* hier onder de properties voor de gradient in de titel */
+/* Properties voor de bewegende gradient in de titel */
 
 @property --x {
   syntax: "<percentage>";
@@ -52,18 +59,13 @@ html {
 }
 
 /**************************
-* MARK: Algemene Styling
+* MARK: Algemene styling
 **************************/
 
 *,
-*::after,
-*::before {
+*::before,
+*::after {
   box-sizing: border-box;
-}
-
-img {
-  max-width: 100%;
-  height: auto;
 }
 
 body {
@@ -83,11 +85,28 @@ body {
   background-repeat: no-repeat;
 }
 
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  font-family: "Redaction35", sans-serif;
+  color: rgb(0, 255, 68);
+}
+
+h2,
+p {
+  text-align: center;
+  font-family: "Tiny5duo", sans-serif;
+}
+
 /**************************
-* MARK: Header 
+* MARK: Toegankelijkheid
 **************************/
 
 /* Skip to content */
+
 .skip-link {
   position: absolute;
   top: -100px;
@@ -102,26 +121,11 @@ body {
   top: 20px;
 }
 
-header {
-}
-/* hier onder het collage */
+/**************************
+* MARK: Header
+**************************/
 
-.titel-collage {
-  font-size: 300px;
-
-  background-image: url("../images/joqu-collage.webp");
-  background-size: auto 2.0667em;
-  background-repeat: no-repeat;
-  background-position: center;
-
-  padding: 0.5333em 0;
-}
-
-.titel-collage h1 {
-  margin: 0;
-}
-
-/* hier onder de menu knoppen en effect */
+/* Over mij en contact knoppen */
 
 .top-knoppen {
   display: flex;
@@ -152,6 +156,177 @@ header {
   outline-offset: 4px;
 }
 
+/* Knop om de animatie te pauzeren */
+
+.animatie-knop {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: deeppink;
+  border: 1px solid deeppink;
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.animatie-knop:hover {
+  background-color: deeppink;
+  color: black;
+}
+
+.animatie-knop:focus-within {
+  outline: 2px solid rgb(0, 255, 68);
+  outline-offset: 4px;
+}
+
+/* Animatie pauzeren wanneer de checkbox is aangevinkt */
+
+body:has(#animatie-stop:checked) .titel-collage h1 {
+  animation-play-state: paused;
+}
+
+/**************************
+* MARK: Titel en collage
+**************************/
+
+/* Collage achter de titel */
+
+.titel-collage {
+  font-size: clamp(60px, 25vw, 300px);
+
+  background-image: url("../images/joqu-collage.webp");
+  background-size: auto 2.0667em;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  padding: 0.5333em 0;
+}
+
+.titel-collage h1 {
+  margin: 0;
+}
+
+/* Titel met bewegende gradient */
+
+h1 {
+  font-family: "Anton", sans-serif;
+  font-size: 1em;
+  line-height: 1;
+  text-align: center;
+
+  background-image: radial-gradient(
+    ellipse 130% 150% at var(--x) var(--y) in oklch,
+    red 0%,
+    deeppink 30%,
+    rgb(153, 93, 255) 65%,
+    rgb(0, 100, 255) 100%
+  );
+
+  background-clip: text;
+  color: transparent;
+
+  animation: --s-ani 15s ease-in-out infinite;
+}
+
+/* Animatie van het centerpunt van de gradient */
+
+@keyframes --s-ani {
+  0% {
+    --x: 0%;
+    --y: 0%;
+  }
+
+  20% {
+    --x: 80%;
+    --y: 30%;
+  }
+
+  40% {
+    --x: 40%;
+    --y: 100%;
+  }
+
+  60% {
+    --x: 100%;
+    --y: 60%;
+  }
+
+  80% {
+    --x: 20%;
+    --y: 80%;
+  }
+
+  100% {
+    --x: 0%;
+    --y: 0%;
+  }
+}
+
+/**************************
+* MARK: Navigation
+**************************/
+
+nav ul {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  list-style: none;
+  padding: 0 15px 30px;
+  margin: 0;
+}
+
+nav ul li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/**************************
+* MARK: Main
+**************************/
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+}
+
+article {
+  width: 100%;
+}
+
+/**************************
+* MARK: Foto-grid
+**************************/
+
+/* Responsive grid */
+
+.foto-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(12em, 100%), 1fr));
+  gap: 20px;
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Afbeeldingen binnen het grid */
+
+.foto-grid img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  display: block;
+  padding: 10px;
+}
+
 /**************************
 * MARK: Footer
 **************************/
@@ -162,11 +337,16 @@ footer {
   align-items: center;
 }
 
-/* hier onder hoe ik de webring, onderaan heb gekregen */
+/* Webring onderaan de footer plaatsen */
+
 footer .webring {
   order: 1;
   padding-bottom: 20px;
 }
+
+/**************************
+* MARK: Formulier
+**************************/
 
 form {
   display: grid;
@@ -272,146 +452,6 @@ form:valid button:hover {
   background-color: var(--highlight-valid);
   color: white;
 }
-
-/**************************
-* MARK: Main
-**************************/
-
-main {
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-}
-
-article {
-  width: 100%;
-}
-
-h1 {
-  font-family: "Anton", sans-serif;
-  font-size: 1em;
-  line-height: 1;
-  text-align: center;
-  background-image: radial-gradient(
-    ellipse 130% 150% at var(--x) var(--y) in oklch,
-    red 0%,
-    deeppink 30%,
-    rgb(153, 93, 255) 65%,
-    rgb(0, 100, 255) 100%
-  );
-
-  background-clip: text;
-  color: transparent;
-
-  animation: --s-ani 15s ease-in-out infinite;
-}
-
-/* Animatie van het centerpunt */
-
-@keyframes --s-ani {
-  0% {
-    --x: 0%;
-    --y: 0%;
-  }
-
-  20% {
-    --x: 80%;
-    --y: 30%;
-  }
-
-  40% {
-    --x: 40%;
-    --y: 100%;
-  }
-
-  60% {
-    --x: 100%;
-    --y: 60%;
-  }
-
-  80% {
-    --x: 20%;
-    --y: 80%;
-  }
-
-  100% {
-    --x: 0%;
-    --y: 0%;
-  }
-}
-
-a {
-  font-family: "Redaction35", sans-serif;
-  color: rgb(0, 255, 68);
-}
-
-main {
-  width: 100%;
-  display: flex;
-  justify-content: center;
-}
-
-h2,
-p {
-  text-align: center;
-}
-
-.foto-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(12em, 100%), 1fr));
-  gap: 20px;
-  width: 90%;
-  max-width: 1000px;
-  margin: 0 auto;
-  padding: 20px;
-}
-
-.foto-grid img {
-  width: 100%;
-  height: auto;
-  aspect-ratio: 4 / 3;
-  object-fit: contain;
-  display: block;
-  border: 3px solid deeppink;
-  border-radius: 30px;
-  padding: 10px;
-}
-
-/**************************
-* MARK: Navigation
-**************************/
-
-nav ul {
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  align-items: center;
-  gap: 40px;
-  list-style: none;
-  padding-bottom: 30px;
-  margin: 0;
-}
-
-nav ul li {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-nav ul li::before {
-  content: "";
-  display: inline-block;
-  width: 20px;
-  height: 20px;
-  /* background-image: url("../images/Silver-star.gif"); */
-  background-size: contain;
-  background-repeat: no-repeat;
-  background-position: center;
-}
-
-/**************************
-* MARK: Section ...
-**************************/
 
 /**************************
 * MARK: Lightmode
