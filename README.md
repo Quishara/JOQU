@@ -99,4 +99,27 @@ Zie ik mezelf nog wel terug in wat ik doe?
 Kijk regelmatig kritisch naar wat je aan het doen bent en vraag je dan af of dit wel is wat je wil maken, en wat je wil leren.
 --ja ik zie mezelf wel nog terug
 
-<h1>23 nov, 2026</h1>
+<h1>catch up, 2026</h1>
+
+<h2>crazy 8 en schetsen</h2>
+
+<h3>wat mis ik nog in readme? </h3>
+
+- miro bord nog erbij
+- visual research (WO: WS 2)
+- Mobile-first schetsen en mini style-guide
+- Randvoorwaarde schetsen en Deepdive schetsen
+
+  ---- Checkout (WO: WS 2)------
+  Leg uit waar het Visual Research in 3 stappen naartoe werkt
+  Vertel in 2 zinnen waar jouw Garden over gaat, en met welke content je dat gaat doen (beeld, tekst, sound, animatie enz).
+  Vertel kort welk idee van de Crazy 8 je het liefst zou willen uitvoeren/ verder zou willen onderzoeken.
+
+- De 1e week van de sprint heb je veel onderzoek gedaan, ben je tot een schets ontwerp gekomen voor je Digital Garden en ben je gestart met je html structuur.
+
+  ---- Checkout (MA: WS 4)------
+  Leg uit wanneer een website 'lelijk' wordt en geef voorbeelden wat je kan doen om deze 'lelijke' onderdelen te fixen?
+
+Vertel welke volgende stap je neemt om je website responsive te maken.
+
+Kun je het ontwerp en de bouw van je eigen Garden (zo uit je hoofd) onderbouwen in Webby vocabulair?

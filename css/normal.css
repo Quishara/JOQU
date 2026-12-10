@@ -83,6 +83,10 @@ body {
   background-color: black;
   color: white;
 
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto 1fr auto;
+
   background-image: radial-gradient(
     ellipse at bottom right,
     rgba(255, 20, 147, 0.5),
@@ -461,6 +465,15 @@ form:valid button:hover {
   color: white;
 }
 
+/**************************
+* MARK: Responsive layout
+**************************/
+
+@media (min-width: 768px) {
+  .foto-grid {
+    gap: 30px;
+  }
+}
 /**************************
 * MARK: Lightmode
 **************************/
