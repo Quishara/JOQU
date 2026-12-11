@@ -140,9 +140,9 @@ p {
 /* Over mij en contact knoppen */
 
 .top-knoppen {
-  display: flex;
-  justify-content: flex-end;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  justify-content: end;
   gap: 20px;
   padding: 20px;
 }
