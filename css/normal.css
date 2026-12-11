@@ -280,19 +280,19 @@ h1 {
 **************************/
 
 nav ul {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
+  display: grid;
+  grid-auto-flow: column;
   justify-content: center;
   align-items: center;
-  gap: 20px;
+  gap: 50px;
   list-style: none;
   padding: 0 15px 30px;
   margin: 0;
 }
 
 nav ul li {
-  display: flex;
+  display: grid;
+  grid-auto-flow: column;
   align-items: center;
   gap: 8px;
 }
@@ -302,9 +302,8 @@ nav ul li {
 **************************/
 
 main {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: 1fr;
   width: 100%;
 }
 
@@ -472,6 +471,14 @@ form:valid button:hover {
 @media (min-width: 768px) {
   .foto-grid {
     gap: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  nav ul {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(2, auto);
+    justify-content: center;
   }
 }
 /**************************
