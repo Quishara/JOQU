@@ -60,9 +60,9 @@ Heeft 'de ander' een aanvulling op je onderwerp?​
 Wat is het karakter/ de uitstraling/ het gevoel dat bij het onderwerp past? (bijv. stoer, hip, vrolijk, dynamisch, eenvoudig, enz.)​
 -- Denk misschien hip, en dynamisch, gamer dungeon vibes, maar ook girly en grafisch.
 
-Welke inspiratie kun je uit je 25 afbeeldingen halen. Stijl, een gevoel, vorm, enz.​
--- game inspiratie, wat voor stijl ze hebben en welke ik kan gebruiken in mijn website. Van het andere deel kan ik insipratie pakken van echte vormgeving voor op mijn website, en kleur en elementen.
---
+Welke inspiratie kun je uit je 25 afbeeldingen halen. Stijl, een gevoel, vorm, enz:
+Game inspiratie, wat voor stijl ze hebben en welke ik kan gebruiken in mijn website. Van het andere deel kan ik insipratie pakken van echte vormgeving voor op mijn website, en kleur en elementen.
+
 ​
 
 <h3>Een stip op de horizon​</h3>
@@ -76,6 +76,8 @@ Ik begin met een stukje eigen content over wie ik ben en hoe ik op deze onderwer
 Als het begin is gemaakt kan ik mijn Garden verder uitbreiden door van alles en nog wat toe te voegen aan mijn website, niet met specifieke volgorde. Spelen met css en html en buttons die bijvoorbeeld de hele website veranderen.​
 ![Screenshot](images/remark/25-50.png)
 ![Screenshot](images/remark/50-50.png)
+
+<h3>Visual research</h3>
 
 <h1>23 nov, 2026</h1>
 
@@ -105,15 +107,17 @@ Kijk regelmatig kritisch naar wat je aan het doen bent en vraag je dan af of dit
 
 <h3>wat mis ik nog in readme? </h3>
 
-- miro bord nog erbij
-- visual research (WO: WS 2)
+- visual research/miro bord (WO: WS 2)
+  ![Screenshot](images/README/visual-research.png)
+
 - Mobile-first schetsen en mini style-guide
+
 - Randvoorwaarde schetsen en Deepdive schetsen
 
   ---- Checkout (WO: WS 2)------
-  Leg uit waar het Visual Research in 3 stappen naartoe werkt
-  Vertel in 2 zinnen waar jouw Garden over gaat, en met welke content je dat gaat doen (beeld, tekst, sound, animatie enz).
-  Vertel kort welk idee van de Crazy 8 je het liefst zou willen uitvoeren/ verder zou willen onderzoeken.
+  Leg uit waar het Visual Research in 3 stappen naartoe werkt.
+  - Vertel in 2 zinnen waar jouw Garden over gaat, en met welke content je dat gaat doen (beeld, tekst, sound, animatie enz).
+    Vertel kort welk idee van de Crazy 8 je het liefst zou willen uitvoeren/ verder zou willen onderzoeken.
 
 - De 1e week van de sprint heb je veel onderzoek gedaan, ben je tot een schets ontwerp gekomen voor je Digital Garden en ben je gestart met je html structuur.
 
