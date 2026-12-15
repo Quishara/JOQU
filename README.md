@@ -175,3 +175,5 @@ Wat is jouw ideale regellengte (measure):
 Die ligt rond de 47 - 75 tekens per regel. Bij langere regels raak je sneller kwijt waar je bent gebleven en bij kortere regels word je leesritme te vaak onderbroken.
 Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen:
 Ik zou kiezen voor vorm, ik vind het namelijk zelf altijd heel tof om te zien als 2 totaal verschillende fonts worden gemixt en gebruikt op welke manier dan ook. Ookal is het niet altijd even mooi vind ik het toch altijd wel wat hebben. Het kan zeker ook mooi, en dan kan het juist heel stijlvol worden.
+
+Huiswerk en schetsen:![Screenshot](images/README/16-dec.png)
