@@ -1,10 +1,12 @@
-<h1> 9 nov, 2026 </h1>
+<h1>SPRINT 1</h1>
+
+<h2> 9 nov, 2026 </h2>
 
 Leg uit wat een source hosting platform is en voor welke jij gekozen hebt. = Github, is een platform waaruit ik mijn domein code kan hosten, en ik heb gekozen voor deze omdat school het zei.
 Vertel welke domeinnaam jij gekozen hebt en hoe je die hebt gekoppeld aan jouw pagina. = Ik heb gekozen voor JOQU, ik heb die gekoppeld door op github de daam te veranderen en op transip de domein naam te kopen en de ip adressen te koppelen aan mijn github ip's
 Beschrijf hoe je aanpassingen aan jouw pagina kunt maken en hoe je er voor zorgt dat die op het web gepubliceerd worden. = Ik kan het aanpassen in VSCodium en als ik het daar opsla dan word het automatisch door gevoerd en gepubliceerd naar mijn domein pagina.
 
-  <h1>  11 nov, 2026 </h1>
+  <h2>  11 nov, 2026 </h2>
 
 We hebben uitleg gehad over het web en waar het uit bestaat en hoe alles samen werkt, wat wat doet en wat wij gaan doen. Daarnaast zijn we bezig geweest met css en hebben we gewerkt aan een lelijke website maken. Geleerd hoe je tekst zo kan maken dat het zich aanpast aan het scherm, want bepaalde font-sizes zijn te groot op een telefoon. Hier gebruike je dan een soort rekensom. Ook hebben we geleerd dat je bijvoorbeld een form kan laten ordenen door display:fles te gebruiken.
 
@@ -12,7 +14,7 @@ We hebben uitleg gehad over het web en waar het uit bestaat en hoe alles samen w
 
 We hebben uitleg gehad over @font-face. Wat je het beste kan doen en hoe je het moet gebruiken.
 
-<h1>13 nov, 2026 </h1>
+<h2>13 nov, 2026 </h2>
 
 Vandaag was nicky ziek, dus heb ik thuis schetsen gemaakt van een take-out menu design voor een tablet of een website.
 
@@ -30,24 +32,24 @@ Ik wil aan de slag gaan met het maken van een soort digital archief, wat allemaa
 
 Mix van mysims maken met mijn hobbies. Een soort van mysims wereld. die overloopt in dead by daylight, en dayz en gta.
 
-<h1>17 nov, 2026</h1>
+<h2>17 nov, 2026</h2>
 
-<h2> PRACTICUM 1 </h2>
+<h3> PRACTICUM 1 </h3>
 
 Ik heb vandaag het practicum Light & Darkmode gedaan. Hier heb ik geleerd hoe je een light en darkmode kan toevoege, en hoe je het automatisch kan laten mee gaan met wat je ingesteld hebt op je computer. Ook hebben we geleerd hoe je afbeeldingen kan mee laten veranderen met de website grote in combinatie met de light en dakrmode (responsive afbeeldingen).
 
 ![Screenshot van webby opdracht](images/README/Light&darkmode.png)
 ![Screenshot](images/README/responsive_images.png)
 
-<h2>REMARK</h1>
+<h3>REMARK</h3>
 
 Dit heeft me in zijn geheel veel te veel tijd gekost lol. Ik ben zomaar extra random dingen gaan doen HAH. uiteindelijk opzich wel grappig geworden, gelukkig. slay
 ![Screenshot van webby opdracht](images/README/remark-1.png)
 ![Screenshot](images/README/remark-2.png)
 
-<h1>18 nov, 2026</h1>
+<h2>18 nov, 2026</h2>
 
-<h2>REMARK vragenlijst</h2>
+<h3>REMARK vragenlijst</h3>
 
 <h3>Eigen verbinding:​</h3>
 
@@ -65,7 +67,7 @@ Game inspiratie, wat voor stijl ze hebben en welke ik kan gebruiken in mijn webs
 
 ​
 
-<h3>Een stip op de horizon​</h3>
+<h2>Een stip op de horizon​</h2>
 
 Wat zou je willen vertellen over het onderwerp aan een ander? en hoe zou je dat voor je kunnen zien? middels welke beeld, tekst, animatie, inhoudelijke content? (bijv. Ik wil voornamelijk afbeeldingen tonen, als een soort Pinterest, of ik wil muziek fragmenten laten horen, of ik gebruik korte teksten met eigen foto's). ​
 
@@ -79,7 +81,7 @@ Als het begin is gemaakt kan ik mijn Garden verder uitbreiden door van alles en 
 
 <h3>Visual research</h3>
 
-<h1>23 nov, 2026</h1>
+<h2>23 nov, 2026</h2>
 
 HTML validatie
 Is de HTML die je hebt geschreven nog wel valide? Check het regelmatig, hiermee voorkom je onverklaarbare fouten. En klopt de HTML wel? Gebruik je de juiste elementen op de juiste plek?
@@ -100,6 +102,8 @@ Overtreed je de wet niet? Bijvoorbeeld door afbeeldingen van iemand anders te ge
 Zie ik mezelf nog wel terug in wat ik doe?
 Kijk regelmatig kritisch naar wat je aan het doen bent en vraag je dan af of dit wel is wat je wil maken, en wat je wil leren.
 --ja ik zie mezelf wel nog terug
+
+<h1>SPRINT 2</h1>
 
 <h1>catch up, 2026</h1>
 
@@ -127,3 +131,47 @@ Kijk regelmatig kritisch naar wat je aan het doen bent en vraag je dan af of dit
 Vertel welke volgende stap je neemt om je website responsive te maken.
 
 Kun je het ontwerp en de bouw van je eigen Garden (zo uit je hoofd) onderbouwen in Webby vocabulair?
+
+<h1>SPRINT 3</h1>
+
+<h2>Maandag 14 dec</h2>
+Leg uit wat er met de volgende termen bedoeld wordt: 
+Kerning: 
+  De afstand tussen twee specifieke letters aanpassen.
+Tracking: 
+  De letterafstand binnen een woord of tekstblok aanpassen.
+Leading: 
+  De verticale afstand tussen de basislijn van tekstregels.
+Flush-left: 
+  Links uitgelijnde tekst.
+Flush-right: 
+  Rechts uitgelijnde tekst.
+Centered: 
+  Tekst die vanuit het midden wordt uitgelijnd
+Justified: 
+  Uitgevulde tekst die aan beide kanten gelijk loopt.
+Indent: 
+  De eerste regel van een alinea springt naar binnen.
+Outdent: 
+  De eerste regel van een alinea springt naar buiten.
+Modular scale: 
+  Een reeks lettergroottes gebaseerd op een vaste verhouding, voor harmonie en consistentie.
+movable type: 
+  Een druktechniek met losse, herbruikbare letters en tekens.
+focus punt: 
+  Het element dat als eerste de aandacht trekt.
+spatial tension: 
+  Visuele spanning die ontstaat door de plaatsing can elementen en het gebruik van witruimte.
+
+vijf soorten contrast:
+
+- Verschil in grootte (size)
+- Verschil in letterdikte(weight)
+- Verschil in vorm of lettertype (shape)
+- Verschil in kleur of helderheid (color)
+- Verschil in hoeveelheid witruimte (space)
+
+Wat is jouw ideale regellengte (measure):
+Die ligt rond de 47 - 75 tekens per regel. Bij langere regels raak je sneller kwijt waar je bent gebleven en bij kortere regels word je leesritme te vaak onderbroken.
+Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen:
+Ik zou kiezen voor vorm, ik vind het namelijk zelf altijd heel tof om te zien als 2 totaal verschillende fonts worden gemixt en gebruikt op welke manier dan ook. Ookal is het niet altijd even mooi vind ik het toch altijd wel wat hebben. Het kan zeker ook mooi, en dan kan het juist heel stijlvol worden.
