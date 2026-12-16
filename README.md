@@ -76,11 +76,25 @@ en wil dat laten zien door alles wat met gamen en mijn brein te maken heeft aan 
 Ik begin met een stukje eigen content over wie ik ben en hoe ik op deze onderwerpen ben gekomen. ​
 Als het begin is gemaakt kan ik mijn Garden verder uitbreiden door van alles en nog wat toe te voegen aan mijn website, niet met specifieke volgorde. Spelen met css en html en buttons die bijvoorbeeld de hele website veranderen.​
 
-![Screenshot](images/remark/50-50.png)
+![Screenshot](images/README/50:50.png)
 
 <h2>Visual research</h2>
 
-![Screenshot](images/remark/visual-research.png)
+- Leg uit waar het Visual Research in 3 stappen naartoe werkt
+
+1. Je hebt een onderwerp, content en mogelijke richting verkent. Nu ga je visuele bronnen op zoeken, je kijkt naar kenmerken, beeld/vorm, kleur, typografie die aansluiten bij jouw onderwerp.
+2. Je probeert uit de cliche te denken, je gaat abstract denken en kijken naar jouw ontwerpproces.
+3. Dan ga je schetsen maken vanuit die bevindingen.
+
+![Screenshot](images/README/visual-research.png)
+
+Vertel in 2 zinnen waar jouw Garden over gaat, en met welke content je dat gaat doen (beeld, tekst, sound, animatie enz).
+
+- Mijn digital harden gaat over alles wat mij viuseel aanspreekt, jezelf uiten en hoe ik dat het liefst doe in combinatie met eventuele hobbies.
+
+Vertel kort welk idee van de Crazy 8 je het liefst zou willen uitvoeren/ verder zou willen onderzoeken.
+
+- Groot contrast, dat spreekt mij altijd aan.
 
 <h2>23 nov, 2026</h2>
 
