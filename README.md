@@ -106,7 +106,7 @@ Welke feedback heb je gehad?
 
 - Helaas was ik deze dag niet aanwezig, dus heb ik geen feedback op kunnen doen. Ik heb nadat ik dit moment heb gemist, een besef moment gehad dat het echt belangerijk is om bij de feedback momenten te zijn. Sinds deze gemist te hebben heb ik geen feedback moment meer gemist.
 
-<h2>23 nov, Maandag</h2>
+<h2>21 nov, Maandag</h2>
 
 <h3>Bi-weekly geek 1</h3>
 
@@ -135,6 +135,10 @@ Vertel welke volgende stap je neemt om je website responsive te maken.
 Kun je het ontwerp en de bouw van je eigen Garden (zo uit je hoofd) onderbouwen in Webby vocabulair?
 
 - uhh deze snap ik niet helemaal? Mijn onderwerp is nu een soort visuele collectie van alles wat mij aanspreekt, verwoven met mijn hobbies en vertelt eigenlijk bijna een soort van mijn creatieve palet, kwa design bezigheden etc.
+
+<h2>23 nov, Wo Workshop 5</h2>
+
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 
 HTML validatie
 Is de HTML die je hebt geschreven nog wel valide? Check het regelmatig, hiermee voorkom je onverklaarbare fouten. En klopt de HTML wel? Gebruik je de juiste elementen op de juiste plek?
