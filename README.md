@@ -1,12 +1,12 @@
 <h1>SPRINT 0</h1>
 
-<h2> 9 nov, 2026 </h2>
+<h2> 9 nov, Maandag </h2>
 
 Leg uit wat een source hosting platform is en voor welke jij gekozen hebt. = Github, is een platform waaruit ik mijn domein code kan hosten, en ik heb gekozen voor deze omdat school het zei.
 Vertel welke domeinnaam jij gekozen hebt en hoe je die hebt gekoppeld aan jouw pagina. = Ik heb gekozen voor JOQU, ik heb die gekoppeld door op github de daam te veranderen en op transip de domein naam te kopen en de ip adressen te koppelen aan mijn github ip's
 Beschrijf hoe je aanpassingen aan jouw pagina kunt maken en hoe je er voor zorgt dat die op het web gepubliceerd worden. = Ik kan het aanpassen in VSCodium en als ik het daar opsla dan word het automatisch door gevoerd en gepubliceerd naar mijn domein pagina.
 
-<h2>  11 nov, 2026 </h2>
+<h2>  11 nov </h2>
 
 We hebben uitleg gehad over het web en waar het uit bestaat en hoe alles samen werkt, wat wat doet en wat wij gaan doen. Daarnaast zijn we bezig geweest met css en hebben we gewerkt aan een lelijke website maken. Geleerd hoe je tekst zo kan maken dat het zich aanpast aan het scherm, want bepaalde font-sizes zijn te groot op een telefoon. Hier gebruike je dan een soort rekensom. Ook hebben we geleerd dat je bijvoorbeld een form kan laten ordenen door display:fles te gebruiken.
 
@@ -14,7 +14,7 @@ We hebben uitleg gehad over het web en waar het uit bestaat en hoe alles samen w
 
 We hebben uitleg gehad over @font-face. Wat je het beste kan doen en hoe je het moet gebruiken.
 
-<h2>13 nov, 2026 </h2>
+<h2>13 nov </h2>
 
 Vandaag was nicky ziek, dus heb ik thuis schetsen gemaakt van een take-out menu design voor een tablet of een website.
 
@@ -38,7 +38,7 @@ Ik wil aan de slag gaan met het maken van een soort digital archief, wat allemaa
 
 Mix van mysims maken met mijn hobbies. Een soort van mysims wereld. die overloopt in dead by daylight, en dayz en gta.
 
-<h2>17 nov, 2026</h2>
+<h2>17 nov</h2>
 
 <h3> PRACTICUM 1 & REMARK </h3>
 
@@ -86,7 +86,7 @@ Als het begin is gemaakt kan ik mijn Garden verder uitbreiden door van alles en 
 2. Je probeert uit de cliche te denken, je gaat abstract denken en kijken naar jouw ontwerpproces.
 3. Dan ga je schetsen maken vanuit die bevindingen.
 
-![Screenshot](images/README/visual-research.png)
+![Screenshot](images/README/visual.png)
 
 Vertel in 2 zinnen waar jouw Garden over gaat, en met welke content je dat gaat doen (beeld, tekst, sound, animatie enz).
 
@@ -96,7 +96,39 @@ Vertel kort welk idee van de Crazy 8 je het liefst zou willen uitvoeren/ verder 
 
 - Groot contrast, dat spreekt mij altijd aan.
 
-<h2>23 nov, 2026</h2>
+<h3>Mobile-first schetsen</h3>
+
+![Screenshot](images/README/mobile-first-schetsen.png)
+
+<h3>Checkout</h3>
+
+Welke feedback heb je gehad?
+
+- Helaas was ik deze dag niet aanwezig, dus heb ik geen feedback op kunnen doen. Ik heb nadat ik dit moment heb gemist, een besef moment gehad dat het echt belangerijk is om bij de feedback momenten te zijn. Sinds deze gemist te hebben heb ik geen feedback moment meer gemist.
+
+<h2>23 nov, Maandag</h2>
+
+<h3>Bi-weekly geek 1</h3>
+
+Deze heb ik gemist en moet ik dus herkansen.
+
+- De bi-weekly geek is verplicht. Als je je niet hebt voorbereid, of als je er niet bij bent dan moet je herkansen. De herkansing bestaat uit het schrijven van een essay over de stof, met de hand. De herkansingen van de weekly geek zijn aan het eind van het blok, op een vast tijdstip, in een lokaal met een docent er bij.
+
+<h3>Naar een responsive design</h3>
+
+- Opdracht 16, van one column layout naar een responsive design.
+  ![Screenshot](images/README/naar-een-responsive-design.png)
+
+- Opdracht 17, Responsive voorbeelden zoeken.
+  ![Screenshot](images/README/responsive-voorbeelden.png)
+
+<h3>Check-out</h3>
+
+Leg uit wanneer een website 'lelijk' wordt en geef voorbeelden wat je kan doen om deze 'lelijke' onderdelen te fixen?
+
+Vertel welke volgende stap je neemt om je website responsive te maken.
+
+Kun je het ontwerp en de bouw van je eigen Garden (zo uit je hoofd) onderbouwen in Webby vocabulair?
 
 HTML validatie
 Is de HTML die je hebt geschreven nog wel valide? Check het regelmatig, hiermee voorkom je onverklaarbare fouten. En klopt de HTML wel? Gebruik je de juiste elementen op de juiste plek?
