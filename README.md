@@ -126,9 +126,15 @@ Deze heb ik gemist en moet ik dus herkansen.
 
 Leg uit wanneer een website 'lelijk' wordt en geef voorbeelden wat je kan doen om deze 'lelijke' onderdelen te fixen?
 
+- Als een website niet responsive is en zich niet aanpast naar de schermgrotes waarop hij wordt bezocht. Wat je kan doen is werken met grids en alles indelen.
+
 Vertel welke volgende stap je neemt om je website responsive te maken.
 
+- Ik kijk goed wat responsive is, afbeeldingen, tekst, menu's. En zorg ervoor dat het zowel op desktop als mobiel of whatever dan ook goed meeschaalt en alles nogsteeds goed te zien is en goed te gebruiken is.
+
 Kun je het ontwerp en de bouw van je eigen Garden (zo uit je hoofd) onderbouwen in Webby vocabulair?
+
+- uhh deze snap ik niet helemaal? Mijn onderwerp is nu een soort visuele collectie van alles wat mij aanspreekt, verwoven met mijn hobbies en vertelt eigenlijk bijna een soort van mijn creatieve palet, kwa design bezigheden etc.
 
 HTML validatie
 Is de HTML die je hebt geschreven nog wel valide? Check het regelmatig, hiermee voorkom je onverklaarbare fouten. En klopt de HTML wel? Gebruik je de juiste elementen op de juiste plek?
