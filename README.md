@@ -177,3 +177,15 @@ Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie
 Ik zou kiezen voor vorm, ik vind het namelijk zelf altijd heel tof om te zien als 2 totaal verschillende fonts worden gemixt en gebruikt op welke manier dan ook. Ookal is het niet altijd even mooi vind ik het toch altijd wel wat hebben. Het kan zeker ook mooi, en dan kan het juist heel stijlvol worden.
 
 Huiswerk en schetsen:![Screenshot](images/README/16-dec.png)
+
+<h2>Wo: Hiërarchie en Grid</h2>
+Waarom is het goed om een grid in je ontwerp toe te passen? Noem een reden voor de ontwerper en een voor de bezoeker.
+- Zodat je informatie duidelijk en overzichtelijk is, niet alleen voor jouw als ontwerper, maar ook als bezoeker is het fijn als informatie goed geordend is.
+Noem drie manieren om chaos in je ontwerp te voorkomen.
+-grid
+-goed kleur contrast
+-goede hierarchy
+Hoeveel gekkigheid moet er in je werk zitten?
+-zo veel mogelijk, zolang ik het mooi vind
+
+Huiswerk en schetsen:![Screenshot](images/README/let-it-happen.png)
